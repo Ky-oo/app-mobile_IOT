@@ -1,3 +1,16 @@
+Bonjour,
+
+J'ai fait un fork du repository initial afin que le lien redirige bien vers mon profil. Vous pouvez toujours accéder au dépôt initial, mais celui-ci est hébergé sur le compte de mon camarade.
+
+Je souhaiterais apporter un peu de contexte à ce repository.
+
+Ce projet a été réalisé dans le cadre d'un cours lors de ma deuxième année de MBA Développeur Full Stack. Nous disposions d'un simulateur qui envoyait des données de capteurs simulés via un messages broker MQTT. Notre travail consistait ensuite à construire l'API permettant de récupérer ces messages, les nettoyer, les stocker et de les afficher à l'utilisateur dans une application mobile.
+
+- L'IA a été largement utilisée, à la demande de notre intervenant, afin que nous apprenions à la guider efficacement. Je maîtrise cependant la logique fonctionnelle de l'application ainsi que son architecture.
+- Le code est en français parce que mon camarade travaille habituellement avec WLangage. Afin de gagner du temps et de faciliter notre collaboration, nous avons fait le choix d'utiliser le français pour le nommage.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 # Campus connecté
 
 Suivi du CO2 et de la température des salles de cours sur mobile, avec alerte au-dessus de
